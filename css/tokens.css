@@ -1,0 +1,70 @@
+/* ==========================================================================
+   IrodoriPhoto Design System Tokens（桜和紙 × くすみローズ・角丸なし版）
+   --------------------------------------------------------------------------
+   - ベース：桜和紙のような淡い白 (#FDF8F7) / 桜リネン (#F6ECEA)
+   - 文字：温かなココア墨色 (#332A29) / 灰桜ブラウン (#685A58)
+   - メインカラー：深いくすみローズ (#7B4B52)（見出し・主要ボタン専用）
+   - 罫線・補助：淡いローズベージュ (#E5D5D2) / ドライローズ茶 (#987172)
+   - アクセント線：くすみローズゴールド (#C48F84)（1セクション1か所・ボタン禁止）
+   - LINEボタン：落ち着いた緑 (#2F7D4E)
+   - 角丸ルール：角を丸くしない（すべて 0px）
+   ========================================================================== */
+
+:root {
+  /* Colors - Base Surfaces */
+  --color-washi: #fdf8f7;
+  --color-linen: #f6ecea;
+  --color-paper: #ffffff;
+
+  /* Colors - Ink (Text) */
+  --color-sumi: #332a29;
+  --color-stone: #685a58;
+  --color-ash: #857572;
+
+  /* Colors - Brand & Accent */
+  --color-ai-tetsu: #7b4b52;
+  --color-ai-tetsu-hover: #623940;
+  --color-birch: #e5d5d2;
+  --color-birch-strong: #d2bdb9;
+  --color-straw: #987172;
+  --color-yamabuki: #c48f84;
+  --color-line-green: #2f7d4e;
+  --color-line-green-hover: #24633d;
+
+  /* Typography */
+  --font-serif: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-sans: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.96875rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.55rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.35rem;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.25rem;
+  --space-9: 5.75rem;
+
+  /* Radius（お店の要望：角を丸くしない） */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+
+  /* Layout */
+  --container-max: 1160px;
+  --container-narrow: 860px;
+  --header-height: 76px;
+
+  /* Transitions */
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+}
