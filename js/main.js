@@ -109,7 +109,7 @@
       el.textContent = formatYen(val) + suffix;
     });
     document.querySelectorAll("[data-price-mode-label]").forEach(function (el) {
-      el.textContent = isWeekendMode ? "土日祝（税込）" : "平日（税込）";
+      el.textContent = isWeekendMode ? "土日祝料金" : "平日料金";
     });
   }
 
