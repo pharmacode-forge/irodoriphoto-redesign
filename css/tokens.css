@@ -63,7 +63,7 @@
   /* Layout */
   --container-max: 1160px;
   --container-narrow: 860px;
-  --header-height: 102px;
+  --header-height: 112px;
 
   /* Transitions */
   --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
