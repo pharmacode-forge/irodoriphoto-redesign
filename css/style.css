@@ -251,14 +251,14 @@ ul, ol {
 }
 
 .brand-logo__img {
-  height: 64px;
+  height: 82px;
   width: auto;
   display: block;
   object-fit: contain;
 }
 
 .site-footer .brand-logo__img {
-  height: 74px;
+  height: 92px;
 }
 
 .brand-logo__sub {
@@ -1671,15 +1671,15 @@ ul, ol {
 
 @media (max-width: 680px) {
   :root {
-    --header-height: 74px;
+    --header-height: 86px;
   }
 
   .brand-logo__img {
-    height: 54px;
+    height: 68px;
   }
 
   .site-footer .brand-logo__img {
-    height: 66px;
+    height: 80px;
   }
 
   body {
