@@ -1117,17 +1117,18 @@ ul, ol {
   color: var(--color-stone);
 }
 
-/* Voices（イニシャルのみ）
+/* Voices（3件を均等に美しく配置）
    -------------------------------------------------------------------------- */
 .voice-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-5);
 }
 
 .voice-card {
   background-color: var(--color-paper);
   border: 1px solid var(--color-birch);
+  border-top: 2px solid var(--color-birch-strong);
   padding: var(--space-5);
   display: flex;
   flex-direction: column;
@@ -1210,6 +1211,13 @@ ul, ol {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.profile-box__role {
+  font-size: var(--text-xs);
+  color: var(--color-straw);
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
 }
 
 .profile-box__name {
@@ -1633,6 +1641,10 @@ ul, ol {
 
   .steps-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .voice-grid {
+    grid-template-columns: 1fr;
   }
 
   .notice-band__grid {
