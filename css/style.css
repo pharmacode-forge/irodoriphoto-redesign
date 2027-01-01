@@ -795,9 +795,14 @@ ul, ol {
 
 .data-table {
   width: 100%;
-  min-width: 620px;
+  min-width: 780px;
   border-collapse: collapse;
   font-size: var(--text-sm);
+}
+
+.data-table th:first-child,
+.data-table td:first-child {
+  min-width: 176px;
 }
 
 .data-table th,

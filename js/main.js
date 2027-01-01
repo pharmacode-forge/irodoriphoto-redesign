@@ -199,6 +199,11 @@
         "</div>"
       : "";
 
+    const weekendLabel =
+      cfg.menu === "卒園・入学"
+        ? "土日祝（+¥3,300 ※Friendsは1家族+¥1,100）"
+        : "土日祝（+¥3,300）";
+
     container.innerHTML =
       '<div class="simulator">' +
       '<form class="sim-form" onsubmit="return false;">' +
@@ -216,7 +221,9 @@
       '" value="weekday" checked><span>平日（追加なし）</span></label>' +
       '<label class="sim-radio"><input type="radio" name="simDay_' +
       cfg.menu +
-      '" value="weekend"><span>土日祝（+¥3,300 ※Friendsは1家族+¥1,100）</span></label>' +
+      '" value="weekend"><span>' +
+      weekendLabel +
+      "</span></label>" +
       "</div>" +
       "</div>" +
       areaHtml +
